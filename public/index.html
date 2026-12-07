@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MovieRanker — movie ratings from 50,000 real reviews</title>
+<meta name="description" content="Rate movies and see what 50,000 real reviews say. Our AI reads every review you write and tells you if it sounds positive or negative.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="hdr-main">
+    <div class="wrap">
+      <a class="brand" href="#/">Movie<span class="b2">Ranker</span></a>
+      <div class="hdr-search" id="hdrsearch"></div>
+      <div class="hdr-user" id="hdruser"></div>
+    </div>
+  </div>
+  <nav class="navbar">
+    <div class="wrap">
+      <a href="#/" data-route="/">Home</a>
+      <a href="#/movies" data-route="movies">Browse Movies</a>
+      <a href="#/top" data-route="top">Top 10</a>
+      <a href="#/foryou" data-route="foryou">For You</a>
+      <a href="#/ai" data-route="ai">How Our AI Works</a>
+    </div>
+  </nav>
+</header>
+
+<main id="app" class="wrap"></main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div>
+        <a class="brand" href="#/" style="font-size:20px">Movie<span class="b2" style="color:#fff">Ranker</span></a>
+        <p class="foot-about">A school project. We built a movie site where every number comes
+        from real review data: 50,000 movie reviews from a public dataset.</p>
+      </div>
+      <div>
+        <h4>The Data</h4>
+        <a href="https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews" target="_blank" rel="noopener">The review dataset (Kaggle)</a>
+        <a href="#/ai">How our AI works</a>
+        <a href="#/ai">Our test results</a>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <a href="#/account">Sign in / create an account</a>
+        <a href="#/account">Demo accounts</a>
+        <a href="#/movies">Browse all movies</a>
+      </div>
+    </div>
+    <div class="foot-legal">
+      © 2026 MovieRanker · Built with Node.js, Express and SQLite · Review text from the
+      Kaggle IMDB 50K dataset · Posters found with public web search, used for school only.
+    </div>
+  </div>
+</footer>
+
+<div id="toast" class="toast" role="status"></div>
+
+<script src="js/shared/nb.js"></script>
+<script src="js/shared/engine.js"></script>
+<script src="js/api.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# environment — never commit secrets
+.env
+
+# generated data (rebuilt with `npm run seed`)
+data/movieranker.db*
+data/model.json
+data/evaluation.json
+data/evaluation/*
+data/IMDB Dataset.csv
+data/imdb-dataset.zip
+
+# keep the two small source files that the seed needs
+!data/movieranker_data.json
+!data/posters/
+!data/posters/poster_map.json
+
+# misc
+*.log
+.DS_Store
